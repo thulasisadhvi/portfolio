@@ -26,10 +26,10 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0">
             <a href="#" className="text-2xl font-heading font-bold text-white">
-              Portfolio<span className="text-blue-500">.</span>
+              Thulasi Sadhvi <span className="text-blue-500">Chodapuneedi</span>
             </a>
           </div>
-          
+
           {/* Desktop Menu */}
           <div className="hidden md:block">
             <div className="ml-10 flex items-baseline space-x-8">
@@ -47,7 +47,7 @@ const Navbar = () => {
               </a>
             </div>
           </div>
-          
+
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center">
             <button

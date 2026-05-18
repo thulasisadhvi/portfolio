@@ -12,7 +12,7 @@ const Hero = () => {
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center md:text-left flex flex-col md:flex-row items-center justify-between">
-        
+
         {/* Text Content */}
         <div className="md:w-1/2 mb-12 md:mb-0">
           <motion.div
@@ -24,14 +24,14 @@ const Hero = () => {
               Hello, I'm
             </h2>
           </motion.div>
-          
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
             <h1 className="text-5xl md:text-7xl font-heading font-extrabold text-white mb-4 leading-tight">
-              Jane Doe
+              Thulasi Sadhvi Chodapuneedi
             </h1>
           </motion.div>
 
@@ -41,17 +41,17 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.2 }}
           >
             <h3 className="text-2xl md:text-4xl font-bold text-slate-300 mb-6">
-              Full Stack Developer
+              AI & ML Engineer
             </h3>
           </motion.div>
-          
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
             <p className="text-lg text-slate-400 mb-8 max-w-xl mx-auto md:mx-0">
-              I build exceptional and accessible digital experiences for the web. Turning complex problems into beautiful, intuitive designs.
+              Building real-time machine learning systems. I design robust structures and bring data insight together to optimize user experiences.
             </p>
           </motion.div>
 
@@ -61,15 +61,18 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.4 }}
             className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start"
           >
-            <a 
-              href="#projects" 
+            <a
+              href="#projects"
               className="group flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-full font-medium transition-all shadow-[0_0_20px_rgba(59,130,246,0.4)]"
             >
               View My Work
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
-            <a 
-              href="#" 
+            <a
+              href="/resume.pdf"
+              download="Thulasi_Sadhvi_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 px-8 py-4 rounded-full font-medium transition-all"
             >
               Resume
@@ -89,11 +92,14 @@ const Hero = () => {
             >
               <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-blue-600 to-violet-600 blur-2xl opacity-50 animate-pulse"></div>
               <div className="relative w-full h-full rounded-full border-2 border-slate-700 overflow-hidden bg-slate-800 flex items-center justify-center">
-                {/* Placeholder for Photo */}
-                <span className="text-slate-500 font-medium flex flex-col items-center">
-                  <svg className="w-24 h-24 mb-4 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
-                  Your Photo Here
-                </span>
+
+                {/* UPDATED: Replaced the SVG icon placeholder with your actual photo */}
+                <img
+                  src="/hero-avatar.png"
+                  alt="Thulasi Sadhvi Chodapuneedi"
+                  className="w-full h-full object-cover object-center"
+                />
+
               </div>
             </motion.div>
           </Parallax>

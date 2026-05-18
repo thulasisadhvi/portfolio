@@ -1,9 +1,10 @@
 import { motion } from 'framer-motion';
 
 const skillsData = [
-  { category: "Frontend", items: ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"] },
-  { category: "Backend", items: ["Node.js", "Express", "Python", "Django", "PostgreSQL", "MongoDB"] },
-  { category: "Tools & Others", items: ["Git", "GitHub", "Vite", "Webpack", "Docker", "Figma", "Vercel"] }
+  { category: "Machine Learning", items: ["Python", "Pandas", "Numpy", "Scikit-learn", "TensorFlow", "PyTorch", "Keras"] },
+  { category: "Tools & Others", items: ["Git", "GitHub", "VS Code", "Docker", "Vercel"] },
+  { category: "Deep Learning", items: ["CNN", "RNN", "NLP", "Transformers", "Autoencoders", "Generative Models", "Time Series Analysis", "Reinforcement Learning", "Transfer Learning", "Computer Vision"] }
+
 ];
 
 const containerVariants = {
@@ -18,9 +19,9 @@ const containerVariants = {
 
 const itemVariants = {
   hidden: { opacity: 0, scale: 0.8, y: 20 },
-  visible: { 
-    opacity: 1, 
-    scale: 1, 
+  visible: {
+    opacity: 1,
+    scale: 1,
     y: 0,
     transition: { type: "spring", stiffness: 100 }
   }
@@ -30,7 +31,7 @@ const Skills = () => {
   return (
     <section id="skills" className="py-24 bg-slate-800 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -47,7 +48,7 @@ const Skills = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {skillsData.map((skillGroup, index) => (
-            <motion.div 
+            <motion.div
               key={skillGroup.category}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -56,8 +57,8 @@ const Skills = () => {
               className="bg-slate-900 rounded-2xl p-8 border border-slate-700 shadow-xl"
             >
               <h3 className="text-xl font-bold text-white mb-6 border-b border-slate-700 pb-4">{skillGroup.category}</h3>
-              
-              <motion.div 
+
+              <motion.div
                 variants={containerVariants}
                 initial="hidden"
                 whileInView="visible"
